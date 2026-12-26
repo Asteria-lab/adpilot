@@ -1,0 +1,16 @@
+services:
+  adpilot:
+    build: .
+    ports:
+      - "127.0.0.1:8764:8764"
+    volumes:
+      - adpilot-data:/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp
+volumes:
+  adpilot-data:

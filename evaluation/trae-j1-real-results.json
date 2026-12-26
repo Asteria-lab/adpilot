@@ -1,0 +1,97 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "cases": [
+    {
+      "id": "J1-01",
+      "choice": "store",
+      "mode": "model",
+      "baseline": "store",
+      "expected": "traffic",
+      "acceptable": [],
+      "hit": false,
+      "baseline_hit": false
+    },
+    {
+      "id": "J1-02",
+      "choice": "store",
+      "mode": "model",
+      "baseline": "store",
+      "expected": "store",
+      "acceptable": [
+        "events"
+      ],
+      "hit": true,
+      "baseline_hit": true
+    },
+    {
+      "id": "J1-03",
+      "choice": "pay",
+      "mode": "model",
+      "baseline": "pay",
+      "expected": "pay",
+      "acceptable": [],
+      "hit": true,
+      "baseline_hit": true
+    },
+    {
+      "id": "J1-04",
+      "choice": "pay",
+      "mode": "model",
+      "baseline": "pay",
+      "expected": "traffic",
+      "acceptable": [
+        "pay"
+      ],
+      "hit": false,
+      "baseline_hit": false
+    },
+    {
+      "id": "J1-05",
+      "choice": "events",
+      "mode": "model",
+      "baseline": "events",
+      "expected": "events",
+      "acceptable": [
+        "store"
+      ],
+      "hit": true,
+      "baseline_hit": true
+    },
+    {
+      "id": "J1-06",
+      "choice": "creative",
+      "mode": "model",
+      "baseline": "creative",
+      "expected": "creative",
+      "acceptable": [
+        "traffic"
+      ],
+      "hit": true,
+      "baseline_hit": true
+    },
+    {
+      "id": "J1-07",
+      "choice": "holdout",
+      "mode": "model",
+      "baseline": "holdout",
+      "expected": "traffic",
+      "acceptable": [
+        "holdout"
+      ],
+      "hit": false,
+      "baseline_hit": false
+    },
+    {
+      "id": "J1-08",
+      "choice": "wait",
+      "mode": "fallback",
+      "baseline": "wait",
+      "expected": "wait",
+      "acceptable": [],
+      "hit": true,
+      "baseline_hit": true
+    }
+  ],
+  "hits": 5,
+  "baseline_hits": 5
+}

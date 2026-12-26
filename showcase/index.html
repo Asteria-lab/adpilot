@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AdPilot 手游投放诊断案例。切换归因回传、拆解 CPA、复核模型选项。"><title>AdPilot · 广告投放分析案例</title><link rel="stylesheet" href="./case.css"></head>
+<body>
+<header><nav><a class="brand" href="./"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#285bf2"/><path fill="#fff" d="M6 26 16.4 7h4.1L12 26zm10.7 0 5.8-11 7 11h-6l-1-2h-4.7z"/><circle cx="26.5" cy="9" r="2.5" fill="#8fffe4"/></svg>AdPilot</a><div class="links"><a href="#cost">成本拆解</a><a href="#test">诊断评测</a><a href="#build">工程验证</a><a href="./desk.html">知识库与审批</a></div><a class="button" href="./demo.html">打开工作台</a></nav></header>
+<main>
+<section class="hero">
+<div class="intro"><div class="eyebrow">AI 应用作品集　/　手游买量 · v1.5</div>
+<h1>激活成本超标，<br>现在就该<span>降预算吗？</span></h1>
+<p>一条 iOS 拉新计划，目标成本 50 元，报表显示 78 元。试着切换回传状态，看看同一笔消耗为什么会得到三种不同的判断。</p>
+<div class="actions"><a class="button" href="./demo.html#compare">体验回传对照</a><a class="outline" href="./demo.html#pilot">试用智能问数</a></div>
+<small>个人项目 · 合成数据 · 无真实账户操作</small></div>
+<article class="chart"><div class="top"><b>星海远征 · iOS 拉新</b><small>近 14 天</small></div>
+<div class="switch" role="group" aria-label="切换回传状态"><button aria-pressed="true">回传未齐</button><button aria-pressed="false">仅确认完成</button><button aria-pressed="false">模拟补齐</button></div>
+<div class="numbers"><div><small>单次激活成本</small><strong id="cpa"></strong></div><div><small>激活次数</small><strong id="act"></strong></div><div><small>D1 ROAS</small><strong id="roas"></strong></div></div>
+<svg id="plot" viewBox="0 0 480 144" role="img" aria-label="累计激活成本，虚线表示目标 50 元"></svg>
+<div class="conclusion" aria-live="polite"><b id="decision"></b><p id="why"></p></div>
+</article></section>
+<section class="split" id="cost"><div><div class="eyebrow">安卓拓量　/　两期对比</div><h2>每次激活多花的 24 元，<br>花在哪儿了？</h2><p>点击单价几乎没变，激活率却从 8.02% 降到 4.98%。下一步先对照下载、安装和首次启动记录，核对转化损失出在哪个环节。</p><a class="outline" href="./demo.html#explain">查看计算过程</a></div>
+<article class="water"><div class="top"><b>单次激活成本变化</b><small>人民币 / 次</small></div>
+<div class="bar"><label>上期 CPA</label><i style="width:62.5%"></i><b>40.00</b></div>
+<div class="bar"><label>点击单价影响</label><i class="minus" style="width:0.47%;margin-left:62.03%"></i><b>−0.30</b></div>
+<div class="bar"><label>激活率影响</label><i class="rise" style="width:37.97%;margin-left:62.03%"></i><b>+24.30</b></div>
+<div class="bar"><label>本期 CPA</label><i style="width:100%"></i><b>64.00</b></div>
+<small>先替换点击单价，再替换激活率。分项随替换顺序变化，不能证明业务原因。</small></article></section>
+<section id="test" class="split"><div><div class="eyebrow">评测记录　/　12 个合成案例</div><h2>提示词改长了，<br>排查建议反而退步了。</h2><p>同一组题，增加异常提示后修正了 1 题，也让 2 题偏离参考项。项目保留了前后两次回答，方便逐题复核。</p><a class="outline" href="./demo.html#lab">对照两次回答</a></div>
+<article class="results"><div class="top"><b>与预设排查项一致的题数</b><small>满分 12</small></div><div id="scores"></div><small>TRAE 团队助理同会话实验。参考项由项目预设，不能据此推算线上准确率。</small></article></section>
+<section class="split" id="rag"><div><div class="eyebrow">v1.5 / 诊断依据与审批</div><h2>让每一条建议<br>都能找到依据。</h2><p>10 张版本化中文知识卡，支持本地关键词检索。真实 LangGraph 工作流持久化待审批状态，通过流程 ID 恢复、采纳或驳回。在线版提供相同检索和浏览器模拟审批。</p><a class="button" href="./desk.html">体验知识库与人工审批</a></div><article class="results"><div class="top"><b>开发回归评测</b><small>60 个合成开发案例</small></div><h2 style="font-size:42px;margin:16px 0;color:#285bf2">60 / 60</h2><p>检索命中与安全拒答全部通过。10 个拒答案例全部正确。80 项 JS、38 项 Python 测试通过。案例用于开发调试，尚无独立盲测准确率。</p></article></section>
+<section id="build"><div class="eyebrow">工程验证　/　单机原型</div><h2>从数字到建议，每一步都能复核。</h2>
+<details open><summary>报表怎么变成诊断？</summary><p>浏览器对 CSV 校验去重，先汇总再计算比率。问数按限定意图调用 2 至 4 个只读工具，遇到缺日、回传未齐或不合理的调用顺序，会暂停比较或停止执行。</p></details>
+<details><summary>模型可以决定什么？</summary><p>规则负责确定优先级和候选范围。模型只建议先检查哪一项，超时或回答越界就使用规则兜底。投放决定由人复核。本页和在线工作台只使用浏览器计算和已标注的实验记录，不调用访客设备上的模型。</p></details>
+<details><summary>MCP 工具如何验收？</summary><p>本机通过标准输入输出连接独立 MCP 进程，依次调用总览、渠道排名、回传对照和成本拆解。客户端读取到当日消耗 19,496 元、409 次激活，并验证了非法周期、未知渠道、预算写操作、错误类型及多余参数等 10 类调用会被拒绝。</p></details>
+<details><summary>在线版与本机版有什么区别？</summary><p>在线版用浏览器演示问数、日报和案例复盘，复核记录仅存当前浏览器。FastAPI 服务、SQLite 数据库和 MCP 进程保留在本机。所有案例均为合成数据，不涉及客户或真实投放收益。</p></details>
+</section></main>
+<footer><span>AdPilot　/　个人项目 · TRAE 辅助开发</span><a href="./demo.html" class="button">进入交互演示</a></footer>
+<script src="./core.js"></script><script src="./evidence.js"></script><script src="./case.js"></script></body></html>

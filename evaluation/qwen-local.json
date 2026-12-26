@@ -1,0 +1,141 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "runtime": "llama.cpp b13710",
+  "temperature": 0,
+  "hits": 6,
+  "baseline": 6,
+  "cases": [
+    {
+      "id": "01",
+      "rule": "cost",
+      "answer": "store",
+      "target": "store",
+      "baseline": "store",
+      "rationale": "点击成本持平但激活率减半，先查点击后的下载与安装。",
+      "valid": true,
+      "hit": true,
+      "baseHit": true
+    },
+    {
+      "id": "02",
+      "rule": "cost",
+      "answer": "store",
+      "target": "traffic",
+      "baseline": "store",
+      "rationale": "激活率持平，点击成本翻倍，先查版位与人群。",
+      "valid": true,
+      "hit": false,
+      "baseHit": false
+    },
+    {
+      "id": "03",
+      "rule": "cost",
+      "answer": "store",
+      "target": "events",
+      "baseline": "store",
+      "rationale": "千次点击仅一次激活，优先核对数据断点。",
+      "valid": true,
+      "hit": false,
+      "baseHit": false
+    },
+    {
+      "id": "04",
+      "rule": "zero",
+      "answer": "events",
+      "target": "events",
+      "baseline": "events",
+      "rationale": "完全零激活，先对账再排查商店。",
+      "valid": true,
+      "hit": true,
+      "baseHit": true
+    },
+    {
+      "id": "05",
+      "rule": "return",
+      "answer": "pay",
+      "target": "pay",
+      "baseline": "pay",
+      "rationale": "成本和激活不变，首日收入骤降，先查付费口径。",
+      "valid": true,
+      "hit": true,
+      "baseHit": true
+    },
+    {
+      "id": "06",
+      "rule": "return",
+      "answer": "pay",
+      "target": "traffic",
+      "baseline": "pay",
+      "rationale": "单激活收入小幅下降而点击成本明显上升，先查流量。",
+      "valid": true,
+      "hit": false,
+      "baseHit": false
+    },
+    {
+      "id": "07",
+      "rule": "fatigue",
+      "answer": "creative",
+      "target": "creative",
+      "baseline": "creative",
+      "rationale": "点击率减半，其余指标持平，优先做首帧对照。",
+      "valid": true,
+      "hit": true,
+      "baseHit": true
+    },
+    {
+      "id": "08",
+      "rule": "fatigue",
+      "answer": "creative",
+      "target": "traffic",
+      "baseline": "creative",
+      "rationale": "点击率下降伴随点击成本升高与激活率改善，先拆版位。",
+      "valid": true,
+      "hit": false,
+      "baseHit": false
+    },
+    {
+      "id": "09",
+      "rule": "scale",
+      "answer": "holdout",
+      "target": "holdout",
+      "baseline": "holdout",
+      "rationale": "点击成本稳定且转化改善，保留对照组后小幅模拟。",
+      "valid": true,
+      "hit": true,
+      "baseHit": true
+    },
+    {
+      "id": "10",
+      "rule": "scale",
+      "answer": "holdout",
+      "target": "traffic",
+      "baseline": "holdout",
+      "rationale": "回收改善来自流量变便宜，收入也下降，先核实流量可持续性。",
+      "valid": true,
+      "hit": false,
+      "baseHit": false
+    },
+    {
+      "id": "11",
+      "rule": "cost",
+      "answer": "store",
+      "target": "store",
+      "baseline": "store",
+      "rationale": "点击成本不变，激活率由 8% 降至 5%，先定位点击后损失。",
+      "valid": true,
+      "hit": true,
+      "baseHit": true
+    },
+    {
+      "id": "12",
+      "rule": "cost",
+      "answer": "store",
+      "target": "traffic",
+      "baseline": "store",
+      "rationale": "激活率未变，点击成本由 3.2 元升到 5 元，优先分层核查。",
+      "valid": true,
+      "hit": false,
+      "baseHit": false
+    }
+  ]
+}

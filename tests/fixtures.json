@@ -1,0 +1,320 @@
+[
+  {
+    "rule": "cost",
+    "totals": {
+      "impressions": 844796,
+      "clicks": 19511,
+      "activations": 971,
+      "spend": 62144,
+      "revenue": 23819.21,
+      "ctr": 0.023095516550741244,
+      "cvr": 0.049766798216390754,
+      "cpc": 3.1850750858490082,
+      "cpa": 64,
+      "roas": 0.38329058316168896
+    },
+    "previous": {
+      "impressions": 478612,
+      "clicks": 10982,
+      "activations": 881,
+      "spend": 35240,
+      "revenue": 26804.85,
+      "ctr": 0.022945517454639665,
+      "cvr": 0.08022218175195775,
+      "cpc": 3.2088872700783098,
+      "cpa": 40,
+      "roas": 0.7606370601589103
+    },
+    "ready": true,
+    "thresholds": {
+      "target": 50,
+      "minClicks": 100,
+      "minSpend": 500,
+      "minRoas": 0.6
+    }
+  },
+  {
+    "rule": "scale",
+    "totals": {
+      "impressions": 492448,
+      "clicks": 12273,
+      "activations": 1358,
+      "spend": 42098,
+      "revenue": 39430.65,
+      "ctr": 0.024922428357917994,
+      "cvr": 0.11064939297645238,
+      "cpc": 3.430131182270024,
+      "cpa": 31,
+      "roas": 0.9366395078150982
+    },
+    "previous": {
+      "impressions": 506140,
+      "clicks": 12710,
+      "activations": 1236,
+      "spend": 43260,
+      "revenue": 38904.85,
+      "ctr": 0.025111629193503772,
+      "cvr": 0.0972462627852085,
+      "cpc": 3.4036191974822976,
+      "cpa": 35,
+      "roas": 0.8993261673601479
+    },
+    "ready": true,
+    "thresholds": {
+      "target": 50,
+      "minClicks": 100,
+      "minSpend": 500,
+      "minRoas": 0.6
+    }
+  },
+  {
+    "rule": "delay",
+    "totals": {
+      "impressions": 479401,
+      "clicks": 11387,
+      "activations": 473,
+      "spend": 36894,
+      "revenue": 8907.44,
+      "ctr": 0.023752557879520485,
+      "cvr": 0.04153859664529727,
+      "cpc": 3.2400105383331868,
+      "cpa": 78,
+      "roas": 0.24143329538678376
+    },
+    "previous": {
+      "impressions": 253194,
+      "clicks": 6025,
+      "activations": 429,
+      "spend": 19734,
+      "revenue": 12284.81,
+      "ctr": 0.023795982527232085,
+      "cvr": 0.07120331950207469,
+      "cpc": 3.275352697095436,
+      "cpa": 46,
+      "roas": 0.6225200162156683
+    },
+    "ready": false,
+    "thresholds": {
+      "target": 50,
+      "minClicks": 100,
+      "minSpend": 500,
+      "minRoas": 0.6
+    }
+  },
+  {
+    "rule": "fatigue",
+    "totals": {
+      "impressions": 725785,
+      "clicks": 7917,
+      "activations": 595,
+      "spend": 27965,
+      "revenue": 18407.1,
+      "ctr": 0.010908189064254566,
+      "cvr": 0.07515473032714412,
+      "cpc": 3.5322723253757737,
+      "cpa": 47,
+      "roas": 0.6582192025746468
+    },
+    "previous": {
+      "impressions": 263552,
+      "clicks": 6775,
+      "activations": 539,
+      "spend": 23716,
+      "revenue": 14640.33,
+      "ctr": 0.025706501942690627,
+      "cvr": 0.07955719557195572,
+      "cpc": 3.5005166051660517,
+      "cpa": 44,
+      "roas": 0.6173186878057008
+    },
+    "ready": true,
+    "thresholds": {
+      "target": 50,
+      "minClicks": 100,
+      "minSpend": 500,
+      "minRoas": 0.6
+    }
+  },
+  {
+    "rule": "steady",
+    "totals": {
+      "impressions": 227831,
+      "clicks": 6091,
+      "activations": 512,
+      "spend": 22016,
+      "revenue": 15880.88,
+      "ctr": 0.026734728812145846,
+      "cvr": 0.0840584468888524,
+      "cpc": 3.6145132162206535,
+      "cpa": 43,
+      "roas": 0.7213335755813953
+    },
+    "previous": {
+      "impressions": 199883,
+      "clicks": 5294,
+      "activations": 465,
+      "spend": 19065,
+      "revenue": 12919.54,
+      "ctr": 0.02648549401399819,
+      "cvr": 0.08783528522856063,
+      "cpc": 3.601246694370986,
+      "cpa": 41,
+      "roas": 0.6776574875426175
+    },
+    "ready": true,
+    "thresholds": {
+      "target": 50,
+      "minClicks": 100,
+      "minSpend": 500,
+      "minRoas": 0.6
+    }
+  },
+  {
+    "rule": "steady",
+    "totals": {
+      "impressions": 204792,
+      "clicks": 5797,
+      "activations": 527,
+      "spend": 21607,
+      "revenue": 16037.76,
+      "ctr": 0.028306769795695144,
+      "cvr": 0.09090909090909091,
+      "cpc": 3.727272727272727,
+      "cpa": 41,
+      "roas": 0.7422483454436063
+    },
+    "previous": {
+      "impressions": 176049,
+      "clicks": 4978,
+      "activations": 480,
+      "spend": 18720,
+      "revenue": 13143.58,
+      "ctr": 0.028276218552789282,
+      "cvr": 0.09642426677380474,
+      "cpc": 3.7605464041783847,
+      "cpa": 39,
+      "roas": 0.7021143162393162
+    },
+    "ready": true,
+    "thresholds": {
+      "target": 50,
+      "minClicks": 100,
+      "minSpend": 500,
+      "minRoas": 0.6
+    }
+  },
+  {
+    "rule": "steady",
+    "totals": {
+      "impressions": 172214,
+      "clicks": 4755,
+      "activations": 416,
+      "spend": 17472,
+      "revenue": 12113.18,
+      "ctr": 0.027610995621726458,
+      "cvr": 0.08748685594111462,
+      "cpc": 3.674447949526814,
+      "cpa": 42,
+      "roas": 0.6932909798534799
+    },
+    "previous": {
+      "impressions": 168205,
+      "clicks": 4608,
+      "activations": 378,
+      "spend": 17010,
+      "revenue": 11056.25,
+      "ctr": 0.027395142831663742,
+      "cvr": 0.08203125,
+      "cpc": 3.69140625,
+      "cpa": 45,
+      "roas": 0.6499853027630805
+    },
+    "ready": true,
+    "thresholds": {
+      "target": 50,
+      "minClicks": 100,
+      "minSpend": 500,
+      "minRoas": 0.6
+    }
+  },
+  {
+    "rule": "small",
+    "totals": {
+      "impressions": 2301,
+      "clicks": 56,
+      "activations": 3,
+      "spend": 406,
+      "revenue": 210.78,
+      "ctr": 0.024337244676227728,
+      "cvr": 0.05357142857142857,
+      "cpc": 7.25,
+      "cpa": 135.33333333333334,
+      "roas": 0.5191625615763547
+    },
+    "previous": {
+      "impressions": 2241,
+      "clicks": 55,
+      "activations": 3,
+      "spend": 406,
+      "revenue": 196.25,
+      "ctr": 0.024542614904060688,
+      "cvr": 0.05454545454545454,
+      "cpc": 7.381818181818182,
+      "cpa": 135.33333333333334,
+      "roas": 0.4833743842364532
+    },
+    "ready": true,
+    "thresholds": {
+      "target": 50,
+      "minClicks": 100,
+      "minSpend": 500,
+      "minRoas": 0.6
+    }
+  },
+  {
+    "rule": "zero",
+    "totals": {
+      "impressions": 30000,
+      "clicks": 600,
+      "activations": 0,
+      "spend": 800,
+      "revenue": 290,
+      "ctr": 0.02,
+      "cvr": 0,
+      "cpc": 1.3333333333333333,
+      "cpa": null,
+      "roas": 0.3625
+    },
+    "previous": null,
+    "ready": true,
+    "thresholds": {
+      "target": 50,
+      "minClicks": 100,
+      "minSpend": 500,
+      "minRoas": 0.6
+    }
+  },
+  {
+    "rule": "return",
+    "totals": {
+      "impressions": 30000,
+      "clicks": 600,
+      "activations": 20,
+      "spend": 800,
+      "revenue": 290,
+      "ctr": 0.02,
+      "cvr": 0.03333333333333333,
+      "cpc": 1.3333333333333333,
+      "cpa": 40,
+      "roas": 0.3625
+    },
+    "previous": null,
+    "ready": true,
+    "thresholds": {
+      "target": 50,
+      "minClicks": 100,
+      "minSpend": 500,
+      "minRoas": 0.6
+    }
+  }
+]

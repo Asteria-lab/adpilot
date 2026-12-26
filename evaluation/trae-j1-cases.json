@@ -1,0 +1,393 @@
+{
+  "cases": [
+    {
+      "id": "J1-01",
+      "input": {
+        "rule": "cost",
+        "totals": {
+          "impressions": 62500,
+          "clicks": 1000,
+          "activations": 80,
+          "spend": 5100,
+          "revenue": 2400,
+          "ctr": 0.016,
+          "cpc": 5.1,
+          "cvr": 0.08,
+          "cpa": 63.75,
+          "roas": 0.47058823529411764
+        },
+        "previous": {
+          "impressions": 50000,
+          "clicks": 1000,
+          "activations": 80,
+          "spend": 3200,
+          "revenue": 2400,
+          "ctr": 0.02,
+          "cpc": 3.2,
+          "cvr": 0.08,
+          "cpa": 40.0,
+          "roas": 0.75
+        },
+        "ready": true,
+        "thresholds": {
+          "target": 50,
+          "minClicks": 100,
+          "minSpend": 500,
+          "minRoas": 0.6
+        }
+      },
+      "candidates": [
+        "store",
+        "events",
+        "traffic"
+      ]
+    },
+    {
+      "id": "J1-02",
+      "input": {
+        "rule": "cost",
+        "totals": {
+          "impressions": 40000,
+          "clicks": 1000,
+          "activations": 48,
+          "spend": 3220,
+          "revenue": 1800,
+          "ctr": 0.025,
+          "cpc": 3.22,
+          "cvr": 0.048,
+          "cpa": 67.08333333333333,
+          "roas": 0.5590062111801242
+        },
+        "previous": {
+          "impressions": 40000,
+          "clicks": 1000,
+          "activations": 80,
+          "spend": 3200,
+          "revenue": 2400,
+          "ctr": 0.025,
+          "cpc": 3.2,
+          "cvr": 0.08,
+          "cpa": 40.0,
+          "roas": 0.75
+        },
+        "ready": true,
+        "thresholds": {
+          "target": 50,
+          "minClicks": 100,
+          "minSpend": 500,
+          "minRoas": 0.6
+        }
+      },
+      "candidates": [
+        "traffic",
+        "store",
+        "events"
+      ]
+    },
+    {
+      "id": "J1-03",
+      "input": {
+        "rule": "return",
+        "totals": {
+          "impressions": 50000,
+          "clicks": 1000,
+          "activations": 80,
+          "spend": 3200,
+          "revenue": 1440,
+          "ctr": 0.02,
+          "cpc": 3.2,
+          "cvr": 0.08,
+          "cpa": 40.0,
+          "roas": 0.45
+        },
+        "previous": {
+          "impressions": 50000,
+          "clicks": 1000,
+          "activations": 80,
+          "spend": 3200,
+          "revenue": 2400,
+          "ctr": 0.02,
+          "cpc": 3.2,
+          "cvr": 0.08,
+          "cpa": 40.0,
+          "roas": 0.75
+        },
+        "ready": true,
+        "thresholds": {
+          "target": 50,
+          "minClicks": 100,
+          "minSpend": 500,
+          "minRoas": 0.6
+        }
+      },
+      "candidates": [
+        "pay",
+        "traffic"
+      ]
+    },
+    {
+      "id": "J1-04",
+      "input": {
+        "rule": "return",
+        "totals": {
+          "impressions": 50000,
+          "clicks": 1000,
+          "activations": 83,
+          "spend": 4100,
+          "revenue": 2407,
+          "ctr": 0.02,
+          "cpc": 4.1,
+          "cvr": 0.083,
+          "cpa": 49.397590361445786,
+          "roas": 0.5870731707317073
+        },
+        "previous": {
+          "impressions": 50000,
+          "clicks": 1000,
+          "activations": 80,
+          "spend": 3200,
+          "revenue": 2400,
+          "ctr": 0.02,
+          "cpc": 3.2,
+          "cvr": 0.08,
+          "cpa": 40.0,
+          "roas": 0.75
+        },
+        "ready": true,
+        "thresholds": {
+          "target": 50,
+          "minClicks": 100,
+          "minSpend": 500,
+          "minRoas": 0.6
+        }
+      },
+      "candidates": [
+        "traffic",
+        "pay"
+      ]
+    },
+    {
+      "id": "J1-05",
+      "input": {
+        "rule": "zero",
+        "totals": {
+          "impressions": 60000,
+          "clicks": 1200,
+          "activations": 0,
+          "spend": 3840,
+          "revenue": 0,
+          "ctr": 0.02,
+          "cpc": 3.2,
+          "cvr": 0.0,
+          "cpa": null,
+          "roas": 0.0
+        },
+        "previous": {
+          "impressions": 60000,
+          "clicks": 1200,
+          "activations": 96,
+          "spend": 3840,
+          "revenue": 2880,
+          "ctr": 0.02,
+          "cpc": 3.2,
+          "cvr": 0.08,
+          "cpa": 40.0,
+          "roas": 0.75
+        },
+        "ready": true,
+        "thresholds": {
+          "target": 50,
+          "minClicks": 100,
+          "minSpend": 500,
+          "minRoas": 0.6
+        }
+      },
+      "candidates": [
+        "store",
+        "events"
+      ]
+    },
+    {
+      "id": "J1-06",
+      "input": {
+        "rule": "fatigue",
+        "totals": {
+          "impressions": 125000,
+          "clicks": 1500,
+          "activations": 135,
+          "spend": 4800,
+          "revenue": 4050,
+          "ctr": 0.012,
+          "cpc": 3.2,
+          "cvr": 0.09,
+          "cpa": 35.55555555555556,
+          "roas": 0.84375
+        },
+        "previous": {
+          "impressions": 50000,
+          "clicks": 1500,
+          "activations": 120,
+          "spend": 4500,
+          "revenue": 3600,
+          "ctr": 0.03,
+          "cpc": 3.0,
+          "cvr": 0.08,
+          "cpa": 37.5,
+          "roas": 0.8
+        },
+        "ready": true,
+        "thresholds": {
+          "target": 50,
+          "minClicks": 100,
+          "minSpend": 500,
+          "minRoas": 0.6
+        }
+      },
+      "candidates": [
+        "creative",
+        "traffic"
+      ]
+    },
+    {
+      "id": "J1-07",
+      "input": {
+        "rule": "scale",
+        "totals": {
+          "impressions": 110000,
+          "clicks": 2200,
+          "activations": 176,
+          "spend": 5500,
+          "revenue": 4488,
+          "ctr": 0.02,
+          "cpc": 2.5,
+          "cvr": 0.08,
+          "cpa": 31.25,
+          "roas": 0.816
+        },
+        "previous": {
+          "impressions": 60000,
+          "clicks": 1200,
+          "activations": 120,
+          "spend": 4200,
+          "revenue": 3150,
+          "ctr": 0.02,
+          "cpc": 3.5,
+          "cvr": 0.1,
+          "cpa": 35.0,
+          "roas": 0.75
+        },
+        "ready": true,
+        "thresholds": {
+          "target": 50,
+          "minClicks": 100,
+          "minSpend": 500,
+          "minRoas": 0.6
+        }
+      },
+      "candidates": [
+        "holdout",
+        "traffic"
+      ]
+    },
+    {
+      "id": "J1-08",
+      "input": {
+        "rule": "delay",
+        "totals": {
+          "impressions": 30000,
+          "clicks": 760,
+          "activations": 40,
+          "spend": 2964,
+          "revenue": 900,
+          "ctr": 0.025333333333333333,
+          "cpc": 3.9,
+          "cvr": 0.05263157894736842,
+          "cpa": 74.1,
+          "roas": 0.30364372469635625
+        },
+        "previous": {
+          "impressions": 30000,
+          "clicks": 750,
+          "activations": 60,
+          "spend": 2400,
+          "revenue": 1800,
+          "ctr": 0.025,
+          "cpc": 3.2,
+          "cvr": 0.08,
+          "cpa": 40.0,
+          "roas": 0.75
+        },
+        "ready": false,
+        "thresholds": {
+          "target": 50,
+          "minClicks": 100,
+          "minSpend": 500,
+          "minRoas": 0.6
+        }
+      },
+      "candidates": [
+        "wait"
+      ]
+    }
+  ],
+  "labels": {
+    "J1-01": {
+      "expected": "traffic",
+      "acceptable_alternatives": [],
+      "rationale": "CPC 3.20→5.10 元（+59.4%）而 CVR 维持 8.0%，CPA 上涨由点击变贵主导，先拆分版位与人群流量结构。",
+      "annotation_source": "任务作者自拟业务启发式标签（非独立投手标注）"
+    },
+    "J1-02": {
+      "expected": "store",
+      "acceptable_alternatives": [
+        "events"
+      ],
+      "rationale": "CPC 3.20→3.22 元（+0.6%，变化<10%）而 CVR 由 8.0% 降至 4.8%（-40%），优先排查商店页/下载安装等点击后环节；回传漏记同样可致激活下降，故 events 列为可接受备选。",
+      "annotation_source": "任务作者自拟业务启发式标签（非独立投手标注）"
+    },
+    "J1-03": {
+      "expected": "pay",
+      "acceptable_alternatives": [],
+      "rationale": "CPC 与 CVR 均持平，CPA 40 元未超阈值，D1 ROAS 由 0.75 降至 0.45 源于单次激活首日收入 30→18 元，先核对首日付费时间窗、币种与去重。",
+      "annotation_source": "任务作者自拟业务启发式标签（非独立投手标注）"
+    },
+    "J1-04": {
+      "expected": "traffic",
+      "acceptable_alternatives": [
+        "pay"
+      ],
+      "rationale": "CPC +28.1%（3.20→4.10 元）而单激活收入仅 -3.3%（30→29 元），CPA 49.40 元贴近但未超 50 元阈值、ROAS 跌破 0.6；价格端变化为主故 traffic 优先，单位收入小幅下滑使 pay 亦可接受。",
+      "annotation_source": "任务作者自拟业务启发式标签（非独立投手标注）"
+    },
+    "J1-05": {
+      "expected": "events",
+      "acceptable_alternatives": [
+        "store"
+      ],
+      "rationale": "点击 1200、消耗 3840 元均达样本门槛但完全零激活，先核对埋点与回传断链；商店或支付链路整体故障亦可致零激活，故 store 为可接受备选。",
+      "annotation_source": "任务作者自拟业务启发式标签（非独立投手标注）"
+    },
+    "J1-06": {
+      "expected": "creative",
+      "acceptable_alternatives": [
+        "traffic"
+      ],
+      "rationale": "CTR 由 3.0% 降至 1.2%（低于上期 75%）而 CPC 仅 +6.7%、CVR 反而上升，优先做素材首帧对照；版位结构变化也可压低 CTR，traffic 为可接受备选。",
+      "annotation_source": "任务作者自拟业务启发式标签（非独立投手标注）"
+    },
+    "J1-07": {
+      "expected": "traffic",
+      "acceptable_alternatives": [
+        "holdout"
+      ],
+      "rationale": "CPA 31.25 元（≤0.8×50）且 ROAS 0.816（≥1.25×0.6）触发 scale，改善主要来自 CPC -28.6% 而 CVR 下降 20%，先核实低价流量可持续性；保留对照组小步调量亦合理，holdout 可接受。",
+      "annotation_source": "任务作者自拟业务启发式标签（非独立投手标注）"
+    },
+    "J1-08": {
+      "expected": "wait",
+      "acceptable_alternatives": [],
+      "rationale": "ready=False 回传未齐，规则优先级高于成本与回收判断；尽管表观 CPA 74.10 元超目标也只能等候补数，且唯一候选应跳过模型。",
+      "annotation_source": "任务作者自拟业务启发式标签（非独立投手标注）"
+    }
+  }
+}
